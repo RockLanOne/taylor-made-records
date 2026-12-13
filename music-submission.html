@@ -107,20 +107,20 @@
               >
               <input id="sf-artist" name="Artist Name" required="" type="text" />
               <label for="sf-label"
-                >Label <span class="required-label">(optional)</span></label
+                >Label <span class="required-label">(required)</span></label
               >
-              <input id="sf-label" name="Label" type="text" />
+              <input id="sf-label" name="Label" type="text" / required="">
               <label for="sf-management"
                 >Management Team
-                <span class="required-label">(optional)</span></label
+                <span class="required-label">(required)</span></label
               >
-              <input id="sf-management" name="Management Team" type="text" />
+              <input id="sf-management" name="Management Team" type="text" / required="">
               <fieldset class="genre-field">
                 <legend>
-                  Music Genre <span class="required-label">(optional)</span>
+                  Music Genre <span class="required-label">(required)</span>
                 </legend>
                 <div class="genre-options">
-                  <label><input name="Music Genre" type="radio" value="Hip-Hop" /> Hip-Hop</label>
+                  <label><input name="Music Genre" required="" type="radio" value="Hip-Hop" /> Hip-Hop</label>
                   <label><input name="Music Genre" type="radio" value="R&B" /> R&amp;B</label>
                   <label><input name="Music Genre" type="radio" value="Pop" /> Pop</label>
                   <label><input name="Music Genre" type="radio" value="Country" /> Country</label>
@@ -129,77 +129,73 @@
                 </div>
               </fieldset>
               <label for="sf-phone"
-                >Phone <span class="required-label">(optional)</span></label
+                >Phone <span class="required-label">(required)</span></label
               >
-              <input autocomplete="tel" id="sf-phone" name="Phone" type="tel" />
+              <input autocomplete="tel" id="sf-phone" name="Phone" type="tel" / required="">
               <label for="sf-email"
                 >Email Address
-                <span class="required-label">(optional)</span></label
+                <span class="required-label">(required)</span></label
               >
               <input
                 autocomplete="email"
                 id="sf-email"
                 name="Email Address"
                 type="email"
-              />
+              / required="">
               <label for="sf-city"
-                >City / State <span class="required-label">(optional)</span></label
+                >City / State <span class="required-label">(required)</span></label
               >
-              <input id="sf-city" name="City / State" type="text" />
+              <input id="sf-city" name="City / State" type="text" / required="">
               <label for="sf-website"
-                >Website <span class="required-label">(optional)</span></label
+                >Website <span class="required-label">(required)</span></label
               >
-              <input id="sf-website" name="Website" type="text" />
+              <input id="sf-website" name="Website" type="text" / required="">
               <label for="sf-instagram"
-                >Instagram <span class="required-label">(optional)</span></label
+                >Instagram <span class="required-label">(required)</span></label
               >
-              <input id="sf-instagram" name="Instagram" type="text" />
-              <label for="sf-twitter"
-                >Twitter <span class="required-label">(optional)</span></label
-              >
-              <input id="sf-twitter" name="Twitter" type="text" />
+              <input id="sf-instagram" name="Instagram" type="text" / required="">
               <label for="sf-tiktok"
-                >TikTok <span class="required-label">(optional)</span></label
+                >TikTok <span class="required-label">(required)</span></label
               >
-              <input id="sf-tiktok" name="TikTok" type="text" />
+              <input id="sf-tiktok" name="TikTok" type="text" / required="">
               <label for="sf-single"
                 >Current Single
-                <span class="required-label">(optional)</span></label
+                <span class="required-label">(required)</span></label
               >
-              <input id="sf-single" name="Current Single" type="text" />
+              <input id="sf-single" name="Current Single" type="text" / required="">
               <label for="sf-project"
                 >Current Project
-                <span class="required-label">(optional)</span></label
+                <span class="required-label">(required)</span></label
               >
-              <input id="sf-project" name="Current Project" type="text" />
+              <input id="sf-project" name="Current Project" type="text" / required="">
               <label for="sf-bio"
-                >Bio <span class="required-label">(optional)</span></label
+                >Bio <span class="required-label">(required)</span></label
               >
-              <textarea id="sf-bio" name="Bio"></textarea>
+              <textarea id="sf-bio" name="Bio" required=""></textarea>
               <label for="sf-describe-artist"
                 >How would you describe yourself as an artist?
-                <span class="required-label">(optional)</span></label
+                <span class="required-label">(required)</span></label
               >
               <textarea
                 id="sf-describe-artist"
                 name="How would you describe yourself as an artist?"
-              ></textarea>
+               required=""></textarea>
               <label for="sf-describe-music"
                 >How would you describe your music?
-                <span class="required-label">(optional)</span></label
+                <span class="required-label">(required)</span></label
               >
               <textarea
                 id="sf-describe-music"
                 name="How would you describe your music?"
-              ></textarea>
+               required=""></textarea>
               <label for="sf-different"
                 >What makes you different?
-                <span class="required-label">(optional)</span></label
+                <span class="required-label">(required)</span></label
               >
               <textarea
                 id="sf-different"
                 name="What makes you different?"
-              ></textarea>
+               required=""></textarea>
               <input
                 aria-hidden="true"
                 autocomplete="off"
