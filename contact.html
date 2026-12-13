@@ -1,102 +1,210 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Us — Taylor Made Records</title>
-<meta name="description" content="Contact Taylor Made Records in Atlanta. Call (404) 685-0288, email INFO@TAYLORMADERECORDS.US, or send the contact form.">
-<link rel="stylesheet" href="styles.css">
-<link rel="icon" href="img/logo-clear.png">
-</head>
-<body>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html"><img src="img/logo-clear.png" alt="Taylor Made Records logo"><span class="brand-name">Taylor Made<span>Records</span></span></a>
-    <nav class="main-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="employment.html">Employment</a>
-      <a href="contact.html" class="active">Contact Us</a>
-    </nav>
-  </div>
-</header>
-
-<section class="block">
-  <div class="wrap">
-    <div class="kicker">Taylor Made Records</div>
-    <h1 class="page-title">Contact Us</h1>
-    <p class="section-sub">Got questions? We&rsquo;re here to help.</p>
-    <div class="contact-cards">
-      <div class="contact-card">
-        <div class="label">Call Us</div>
-        <div class="value"><a href="tel:+14046850288">(404) 685-0288</a></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090b0e" />
+    <title>Let’s Connect | Taylor Made Records</title>
+    <meta
+      name="description"
+      content="Connect with Taylor Made Records in Atlanta for artist, business, and employment inquiries. Call (404) 685-0288 or send a message."
+    />
+    <link rel="icon" href="img/logo-clear.png" />
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="Taylor Made Records home"
+          ><img src="assets/logo.webp" alt="" width="60" height="60" /><span
+            >TAYLOR MADE<small>RECORDS</small></span
+          ></a
+        ><button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="menu-lines" aria-hidden="true"></span
+          ><span class="menu-label">Menu</span>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">About Us</a
+          ><a href="employment.html">Employment</a
+          ><a href="contact.html" aria-current="page">Contact Us</a>
+        </nav>
+        <a class="header-contact" href="contact.html">Let’s Connect</a>
       </div>
-      <div class="contact-card">
-        <div class="label">Email Us</div>
-        <div class="value"><a href="mailto:INFO@TAYLORMADERECORDS.US">INFO@TAYLORMADERECORDS.US</a></div>
+    </header>
+    <main id="main">
+      <section class="page-hero contact-hero">
+        <div class="wrap">
+          <p class="eyebrow">CONTACT TAYLOR MADE RECORDS</p>
+          <h1>BIG IDEAS START<br /><span>WITH A CONVERSATION.</span></h1>
+          <p>Artists. Creatives. Businesses. Let’s connect.</p>
+        </div>
+      </section>
+      <section class="section contact-section">
+        <div class="wrap contact-layout">
+          <div class="contact-info">
+            <p class="eyebrow">LET’S TALK</p>
+            <h2>
+              YOUR NEXT MOVE<br /><span class="muted-heading"
+                >STARTS HERE.</span
+              >
+            </h2>
+            <p>
+              Tell us what you have in mind. Connect with our Atlanta team using
+              the form, phone, or email.
+            </p>
+            <dl>
+              <div>
+                <dt>CALL US</dt>
+                <dd><a href="tel:+14046850288">(404) 685-0288</a></dd>
+              </div>
+              <div>
+                <dt>EMAIL US</dt>
+                <dd>
+                  <a href="mailto:INFO@TAYLORMADERECORDS.US"
+                    >INFO@TAYLORMADERECORDS.US</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt>BASED IN</dt>
+                <dd>Atlanta, Georgia</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="form-box">
+            <h2>MAKE THE CONNECTION.</h2>
+            <p class="form-intro">
+              Send a message to Taylor Made Records.<br />Fields marked required
+              must be completed.
+            </p>
+            <form
+              action="https://rocklan-forms.rocklanone.workers.dev/"
+              id="contact-form"
+              method="POST"
+            >
+              <input
+                name="_subject"
+                type="hidden"
+                value="Taylor Made Records: Website Inquiry"
+              />
+              <div class="inquiry-field">
+                <label for="cf-inquiry">I’m reaching out about</label
+                ><select id="cf-inquiry" name="Inquiry">
+                  <option value="General Inquiry">General Inquiry</option>
+                  <option value="Artist Inquiry">Artist Inquiry</option>
+                  <option value="Business Inquiry">Business Inquiry</option>
+                  <option value="A&amp;R Position">A&amp;R Position</option>
+                  <option value="Creative Assistant Position">
+                    Creative Assistant Position
+                  </option>
+                </select>
+              </div>
+              <label for="cf-name"
+                >Name <span class="required-label">(required)</span></label
+              >
+              <input
+                autocomplete="name"
+                id="cf-name"
+                name="Name"
+                required=""
+                type="text"
+              />
+              <label for="cf-email"
+                >Email <span class="required-label">(required)</span></label
+              >
+              <input
+                autocomplete="email"
+                id="cf-email"
+                name="Email"
+                required=""
+                type="email"
+              />
+              <label for="cf-phone"
+                >Phone <span class="required-label">(optional)</span></label
+              >
+              <input autocomplete="tel" id="cf-phone" name="Phone" type="tel" />
+              <label for="cf-message"
+                >Message <span class="required-label">(required)</span></label
+              >
+              <textarea id="cf-message" name="Message" required=""></textarea>
+              <input
+                aria-hidden="true"
+                autocomplete="off"
+                class="hp"
+                name="_honey"
+                tabindex="-1"
+                type="text"
+              />
+              <div
+                class="cf-turnstile"
+                data-size="compact"
+                data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM"
+                style="margin: 16px 0"
+              ></div>
+              <button class="btn" type="submit">Send Message</button>
+            </form>
+            <p id="form-error" class="form-error" role="alert" hidden></p>
+            <div
+              class="form-thanks"
+              id="form-thanks"
+              role="status"
+              tabindex="-1"
+              hidden
+            >
+              <p class="eyebrow">MESSAGE SENT</p>
+              <h2>THANK YOU.</h2>
+              <p>
+                Your message has been received. Thank you for contacting Taylor
+                Made Records.
+              </p>
+              <a href="index.html" class="btn btn-outline">Back to the Label</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <script
+        src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+        async
+        defer
+      ></script>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <a class="brand" href="index.html"
+            ><img
+              src="assets/logo.webp"
+              alt="Taylor Made Records"
+              width="72"
+              height="72"
+            /><span>TAYLOR MADE<small>RECORDS</small></span></a
+          >
+          <p>
+            Dream. Define. Deliver.<br /><span
+              >Atlanta, Georgia. Global insight.</span
+            >
+          </p>
+          <nav aria-label="Footer navigation">
+            <a href="index.html">Home</a><a href="about.html">About Us</a
+            ><a href="employment.html">Employment</a
+            ><a href="contact.html">Contact Us</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <span>© Taylor Made Records. All rights reserved.</span
+          ><a href="tel:+14046850288">(404) 685-0288</a
+          ><a href="mailto:INFO@TAYLORMADERECORDS.US"
+            >INFO@TAYLORMADERECORDS.US</a
+          >
+        </div>
       </div>
-      <div class="contact-card">
-        <div class="label">Based In</div>
-        <div class="value">Atlanta, GA</div>
-      </div>
-    </div>
-    <div class="form-box">
-      <form id="contact-form" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
-        <input type="hidden" name="_subject" value="Taylor Made Records: Contact Form Submission">
-        <label for="cf-name">Name</label>
-        <input id="cf-name" type="text" name="Name" required>
-        <label for="cf-email">Email</label>
-        <input id="cf-email" type="email" name="Email" required>
-        <label for="cf-phone">Phone</label>
-        <input id="cf-phone" type="tel" name="Phone">
-        <label for="cf-message">Message</label>
-        <textarea id="cf-message" name="Message" required></textarea>
-        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM" style="margin:16px 0"></div>
-        <button class="btn" type="submit">Send Message</button>
-      </form>
-      <div class="form-thanks" id="form-thanks" hidden>
-        <h3>Thank You</h3>
-        <p>Your message has been received. We&rsquo;ll get right back to you.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <img src="img/logo-clear.png" alt="Taylor Made Records">
-    <nav class="foot-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="employment.html">Employment</a>
-      <a href="contact.html">Contact Us</a>
-    </nav>
-    <p>Taylor Made Records, Atlanta, GA &middot; (404) 685-0288 &middot; INFO@TAYLORMADERECORDS.US</p>
-    <p class="small">&copy; Taylor Made Records. All rights reserved.</p>
-  </div>
-</footer>
-<script>
-document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (form) {
-  form.addEventListener('submit', function (event) {
-    event.preventDefault();
-    fetch('https://rocklan-forms.rocklanone.workers.dev/', {
-      method: 'POST',
-      body: new FormData(form),
-      headers: { 'Accept': 'application/json' }
-    }).then(function (response) {
-      if (!response.ok) { throw new Error('send failed'); }
-      return response.json();
-    }).then(function (j) {
-      if (String(j.success) !== 'true') { throw new Error('send failed'); }
-      form.hidden = true;
-      document.getElementById('form-thanks').hidden = false;
-    }).catch(function () {
-      alert('Something went wrong sending the form. Please try again, or email us at INFO@TAYLORMADERECORDS.US.');
-    });
-  });
-});
-</script>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-</body>
+    </footer>
+  </body>
 </html>
