@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090b0e" />
+    <title>Music Submission | Taylor Made Records</title>
+    <meta
+      name="description"
+      content="Submit your music to Taylor Made Records in Atlanta. Send your artist details and one song for A&R consideration."
+    />
+    <link rel="icon" href="img/logo-clear.png" />
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="Taylor Made Records home"
+          ><img src="assets/logo.webp" alt="" width="60" height="60" /><span
+            >TAYLOR MADE<small>RECORDS</small></span
+          ></a
+        ><button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="menu-lines" aria-hidden="true"></span
+          ><span class="menu-label">Menu</span>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">About Us</a
+          ><a href="employment.html">Employment</a
+          ><a href="music-submission.html" aria-current="page">Music Submission</a
+          ><a href="contact.html">Contact Us</a>
+        </nav>
+        <a class="header-contact" href="contact.html">Let’s Connect</a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero contact-hero">
+        <div class="wrap">
+          <p class="eyebrow">MUSIC SUBMISSION</p>
+          <h1>YOUR MUSIC.<br /><span>OUR DESK.</span></h1>
+          <p>Submit your music to Taylor Made Records for consideration.</p>
+        </div>
+      </section>
+      <section class="section contact-section">
+        <div class="wrap contact-layout">
+          <div class="contact-info">
+            <p class="eyebrow">A&amp;R</p>
+            <h2>
+              SUBMIT YOUR<br /><span class="muted-heading">MUSIC.</span>
+            </h2>
+            <p>
+              Complete the submission form with your artist details, your
+              current single and project, and your story. Our A&amp;R team
+              reviews every submission that comes in.
+            </p>
+            <p>
+              <strong>Submit your song separately.</strong> Send your one song
+              in MP3 format to
+              <a href="mailto:INFO@TAYLORMADERECORDS.US"
+                >INFO@TAYLORMADERECORDS.US</a
+              >
+              with your artist name, so it can be matched to your submission.
+            </p>
+            <dl>
+              <div>
+                <dt>CALL US</dt>
+                <dd><a href="tel:+14046850288">(404) 685-0288</a></dd>
+              </div>
+              <div>
+                <dt>EMAIL US</dt>
+                <dd>
+                  <a href="mailto:INFO@TAYLORMADERECORDS.US"
+                    >INFO@TAYLORMADERECORDS.US</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt>BASED IN</dt>
+                <dd>Atlanta, Georgia</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="form-box">
+            <h2>TAYLOR MADE ARTIST SUBMISSION.</h2>
+            <p class="form-intro">
+              Tell us who you are and what you are working on.<br />Fields
+              marked required must be completed.
+            </p>
+            <form
+              action="https://rocklan-forms.rocklanone.workers.dev/"
+              id="submission-form"
+              method="POST"
+            >
+              <input
+                name="_subject"
+                type="hidden"
+                value="Taylor Made Records: Music Submission"
+              />
+              <label for="sf-artist"
+                >Artist Name <span class="required-label">(required)</span></label
+              >
+              <input id="sf-artist" name="Artist Name" required="" type="text" />
+              <label for="sf-label"
+                >Label <span class="required-label">(optional)</span></label
+              >
+              <input id="sf-label" name="Label" type="text" />
+              <label for="sf-management"
+                >Management Team
+                <span class="required-label">(optional)</span></label
+              >
+              <input id="sf-management" name="Management Team" type="text" />
+              <fieldset class="genre-field">
+                <legend>
+                  Music Genre <span class="required-label">(optional)</span>
+                </legend>
+                <div class="genre-options">
+                  <label><input name="Music Genre" type="radio" value="Hip-Hop" /> Hip-Hop</label>
+                  <label><input name="Music Genre" type="radio" value="R&B" /> R&amp;B</label>
+                  <label><input name="Music Genre" type="radio" value="Pop" /> Pop</label>
+                  <label><input name="Music Genre" type="radio" value="Country" /> Country</label>
+                  <label><input name="Music Genre" type="radio" value="Alternative" /> Alternative</label>
+                  <label><input name="Music Genre" type="radio" value="Rock" /> Rock</label>
+                </div>
+              </fieldset>
+              <label for="sf-phone"
+                >Phone <span class="required-label">(optional)</span></label
+              >
+              <input autocomplete="tel" id="sf-phone" name="Phone" type="tel" />
+              <label for="sf-email"
+                >Email Address
+                <span class="required-label">(optional)</span></label
+              >
+              <input
+                autocomplete="email"
+                id="sf-email"
+                name="Email Address"
+                type="email"
+              />
+              <label for="sf-city"
+                >City / State <span class="required-label">(optional)</span></label
+              >
+              <input id="sf-city" name="City / State" type="text" />
+              <label for="sf-website"
+                >Website <span class="required-label">(optional)</span></label
+              >
+              <input id="sf-website" name="Website" type="text" />
+              <label for="sf-instagram"
+                >Instagram <span class="required-label">(optional)</span></label
+              >
+              <input id="sf-instagram" name="Instagram" type="text" />
+              <label for="sf-twitter"
+                >Twitter <span class="required-label">(optional)</span></label
+              >
+              <input id="sf-twitter" name="Twitter" type="text" />
+              <label for="sf-tiktok"
+                >TikTok <span class="required-label">(optional)</span></label
+              >
+              <input id="sf-tiktok" name="TikTok" type="text" />
+              <label for="sf-single"
+                >Current Single
+                <span class="required-label">(optional)</span></label
+              >
+              <input id="sf-single" name="Current Single" type="text" />
+              <label for="sf-project"
+                >Current Project
+                <span class="required-label">(optional)</span></label
+              >
+              <input id="sf-project" name="Current Project" type="text" />
+              <label for="sf-bio"
+                >Bio <span class="required-label">(optional)</span></label
+              >
+              <textarea id="sf-bio" name="Bio"></textarea>
+              <label for="sf-describe-artist"
+                >How would you describe yourself as an artist?
+                <span class="required-label">(optional)</span></label
+              >
+              <textarea
+                id="sf-describe-artist"
+                name="How would you describe yourself as an artist?"
+              ></textarea>
+              <label for="sf-describe-music"
+                >How would you describe your music?
+                <span class="required-label">(optional)</span></label
+              >
+              <textarea
+                id="sf-describe-music"
+                name="How would you describe your music?"
+              ></textarea>
+              <label for="sf-different"
+                >What makes you different?
+                <span class="required-label">(optional)</span></label
+              >
+              <textarea
+                id="sf-different"
+                name="What makes you different?"
+              ></textarea>
+              <input
+                aria-hidden="true"
+                autocomplete="off"
+                class="hp"
+                name="_honey"
+                tabindex="-1"
+                type="text"
+              />
+              <div
+                class="cf-turnstile"
+                data-size="compact"
+                data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM"
+                style="margin: 16px 0"
+              ></div>
+              <button class="btn" type="submit">Submit Music</button>
+            </form>
+            <p id="submission-error" class="form-error" role="alert" hidden></p>
+            <div
+              class="form-thanks"
+              id="submission-thanks"
+              role="status"
+              tabindex="-1"
+              hidden
+            >
+              <p class="eyebrow">SUBMISSION RECEIVED</p>
+              <h2>THANK YOU.</h2>
+              <p>
+                Your submission has been received. Remember to send your one
+                song in MP3 format to INFO@TAYLORMADERECORDS.US with your
+                artist name, so it can be matched to your submission.
+              </p>
+              <a href="index.html" class="btn btn-outline">Back to the Label</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <script
+        src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+        async
+        defer
+      ></script>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <a class="brand" href="index.html"
+            ><img
+              src="assets/logo.webp"
+              alt="Taylor Made Records"
+              width="72"
+              height="72"
+            /><span>TAYLOR MADE<small>RECORDS</small></span></a
+          >
+          <p>
+            Dream. Define. Deliver.<br /><span
+              >Atlanta, Georgia. Global insight.</span
+            >
+          </p>
+          <nav aria-label="Footer navigation">
+            <a href="index.html">Home</a><a href="about.html">About Us</a
+            ><a href="employment.html">Employment</a
+            ><a href="music-submission.html">Music Submission</a
+            ><a href="contact.html">Contact Us</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <span>© Taylor Made Records. All rights reserved.</span
+          ><a href="tel:+14046850288">(404) 685-0288</a
+          ><a href="mailto:INFO@TAYLORMADERECORDS.US"
+            >INFO@TAYLORMADERECORDS.US</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

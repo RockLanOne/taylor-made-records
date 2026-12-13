@@ -150,3 +150,63 @@
     }
   });
 })();
+
+(() => {
+  "use strict";
+  const form = document.querySelector("#submission-form");
+  if (!form) return;
+  const errorBox = document.querySelector("#submission-error");
+  const button = form.querySelector('button[type="submit"]');
+  const showError = (message) => {
+    errorBox.textContent = message;
+    errorBox.hidden = false;
+  };
+  let sending = false;
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (sending || !form.reportValidity()) return;
+    errorBox.hidden = true;
+    const payload = new FormData(form);
+    if (!payload.get("cf-turnstile-response")) {
+      showError(
+        "Please complete the security check. If it does not load, email INFO@TAYLORMADERECORDS.US or call (404) 685-0288.",
+      );
+      return;
+    }
+    sending = true;
+    button.disabled = true;
+    button.textContent = "Sending Submission";
+    form.setAttribute("aria-busy", "true");
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 25000);
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: payload,
+        headers: { Accept: "application/json" },
+        signal: controller.signal,
+      });
+      if (!response.ok) throw new Error("send failed");
+      const result = await response.json();
+      if (String(result.success) !== "true") throw new Error("send failed");
+      form.hidden = true;
+      document.querySelector(".form-intro").hidden = true;
+      const thanks = document.querySelector("#submission-thanks");
+      thanks.hidden = false;
+      thanks.focus();
+    } catch (error) {
+      showError(
+        error.name === "AbortError"
+          ? "Delivery could not be confirmed. Please contact INFO@TAYLORMADERECORDS.US or call (404) 685-0288."
+          : "Your submission could not be sent. Please try again or email INFO@TAYLORMADERECORDS.US.",
+      );
+      if (window.turnstile) window.turnstile.reset();
+    } finally {
+      clearTimeout(timeout);
+      sending = false;
+      button.disabled = false;
+      button.textContent = "Submit Music";
+      form.removeAttribute("aria-busy");
+    }
+  });
+})();
