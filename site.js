@@ -26,7 +26,7 @@
   nav
     ?.querySelectorAll("a")
     .forEach((a) => a.addEventListener("click", closeMenu));
-  const media = window.matchMedia("(min-width: 601px)");
+  const media = window.matchMedia("(min-width: 901px)");
   media.addEventListener("change", closeMenu);
 
   const flyers = document.querySelectorAll("[data-lightbox]");
