@@ -1966,8 +1966,8 @@ p {
 
 /* Larger header logo */
 .site-header .brand img {
-  width: 76px;
-  height: 76px;
+  width: 86px;
+  height: 86px;
 }
 @media (max-width: 900px) {
   .site-header .brand img {
